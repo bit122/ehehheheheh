@@ -1197,7 +1197,7 @@ void editorProcessKeypress(int fd) {
         break;
     }
 
-    quit_times = KILO_QUIT_TIMES; /* Reset it to the original value. */
+    quit_times = EDIT_QUIT_TIMES; /* Reset it to the original value. */
 }
 
 int editorFileWasModified(void) {
